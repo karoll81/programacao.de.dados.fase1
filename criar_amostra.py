@@ -21,9 +21,7 @@ def criar_amostra(arquivo_origem, arquivo_destino, qtd=20):
     
     # Separa cabecalho e os dados
     cabecalho = leitor[0]
-    dados = leitor[1:]
-    
-    # Escolhe jogos aleatorios
+    dados = leitor[1:]    
     amostra = random.sample(dados, qtd)
     
     # Salva a amostra
